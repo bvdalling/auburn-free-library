@@ -243,14 +243,23 @@ section{padding:clamp(56px,8vw,110px) 0}
 
 <style>
 footer{background:var(--slate);color:#f6edcf;font-size:15px}
-footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:8px 24px;padding-top:30px;padding-bottom:30px}
+footer .wrap{padding-top:28px;padding-bottom:18px}
+footer .bar{display:grid;grid-template-columns:auto minmax(0,1fr);align-items:center;gap:10px 36px}
 footer p{margin:0}
 footer .sig{font-family:"Kaushan Script",cursive;font-size:26px}
+footer .bar p:last-child{text-align:right}
+footer .credit{padding-top:16px;padding-bottom:20px;border-top:1px solid rgba(246,237,207,.16);font-size:14px;color:rgba(246,237,207,.86);text-align:center}
+footer .credit a{font-weight:700}
 </style>
-<footer><div class="wrap">
+<footer>
+<div class="wrap bar">
   <p class="sig">All Are Welcome</p>
   <p>Auburn Little Free Library, 181 Peterson Ave, Auburn, KY 42206 · One of thousands of <a href="https://littlefreelibrary.org/">little free libraries</a> around the world.</p>
-</div></footer>
+</div>
+<div class="wrap credit">
+  <p>Made with love by <a href="https://timelydevs.com">Timely Systems</a></p>
+</div>
+</footer>
 
 
 <style>
@@ -293,7 +302,10 @@ footer .sig{font-family:"Kaushan Script",cursive;font-size:26px}
   .visit .hours{display:flex;flex-direction:column;align-items:flex-start;gap:12px}
   .visit .hours span{border-radius:12px;line-height:1.35}
   .visit .hours a{padding:8px 0}
-  footer .wrap{flex-direction:column;align-items:flex-start;gap:6px}
+  footer .wrap{padding-top:24px;padding-bottom:16px}
+  footer .bar{grid-template-columns:minmax(0,1fr);gap:8px}
+  footer .bar p:last-child{text-align:left}
+  footer .credit{padding-top:14px;padding-bottom:18px}
   .pol:hover{transform:rotate(var(--r,0deg))}
 }
 
